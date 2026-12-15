@@ -9,7 +9,10 @@ import { ShaderSurface, hexToOklab } from "../_shader-background/ShaderSurface";
 // the blue rises up the sides. The point drifts and a slow, broad noise breathes through the
 // bands, so it moves without ever looking like it moves. On first showing the dark falls from
 // its edge into place over the light, the arch easing up as it comes.
-const SHADER = /* glsl */ `
+//
+// Exported for surfaces built on this background (e.g. ASCII Footer): defines
+// `vec3 horizonShade(vec2 frag)` and the uniforms it reads.
+export const HORIZON_GLSL = /* glsl */ `
 uniform float u_curve;    // how strongly the bands arch
 uniform float u_reach;    // how far down the dark reaches
 uniform float u_softness; // how gradual the bands are
@@ -50,7 +53,7 @@ float outCubic(float x) {
   return 1.0 - x * x * x;
 }
 
-vec3 shade(vec2 frag) {
+vec3 horizonShade(vec2 frag) {
   float t = u_time * 0.1;
   // the intro: 0 all light, 1 the bands in place
   float rise = outCubic(u_age / max(u_intro, 0.01));
@@ -90,6 +93,12 @@ vec3 shade(vec2 frag) {
   x = mix(x, x * x * (3.0 - 2.0 * x), 0.5);
   // a short fade in from the lightest shade at the very start
   return mix(oklabToLinear(u_colors[u_count - 1]), oklabToLinear(rampSmooth(x)), smoothstep(0.0, 0.6, u_age));
+}
+`;
+
+const SHADER = /* glsl */ `${HORIZON_GLSL}
+vec3 shade(vec2 frag) {
+  return horizonShade(frag);
 }
 `;
 
@@ -142,7 +151,7 @@ export function horizonShades(hex: string) {
 
 export type HorizonDirection = "top" | "right" | "bottom" | "left";
 
-const DIRECTIONS: HorizonDirection[] = ["top", "right", "bottom", "left"];
+export const DIRECTIONS: HorizonDirection[] = ["top", "right", "bottom", "left"];
 
 // where the CSS stand-in's ellipse sits, and its size, for each direction
 const FALLBACK = {

@@ -3,12 +3,12 @@
 <h1 align="center">uibrik</h1>
 
 <p align="center">
-  <b>158 free, animated React components.</b><br>
+  <b>159 free, animated React components.</b><br>
   Built with Tailwind CSS v4 and Motion. Install with the shadcn CLI, or let your AI agent do it over MCP.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/components-158%20free-111111?style=flat-square" alt="components: 158 free">
+  <img src="https://img.shields.io/badge/components-159%20free-111111?style=flat-square" alt="components: 159 free">
   <img src="https://img.shields.io/badge/license-MIT-111111?style=flat-square" alt="license: MIT">
   <img src="https://img.shields.io/badge/React-19-111111?style=flat-square" alt="React: 19">
   <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-111111?style=flat-square" alt="Tailwind CSS: v4">
@@ -403,6 +403,14 @@ Click any component to open its live demo, where you can tweak its props and cop
   </tr>
 </table>
 
+### Footer Sections
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/quiet-footer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/quiet-footer/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/quiet-footer/thumb-light-sm.webp" alt="Quiet Footer" width="260"></picture><br><b>Quiet Footer</b></a></td>
+  </tr>
+</table>
+
 ### Cards
 
 <table>
@@ -590,6 +598,7 @@ Click any component to open its live demo, where you can tweak its props and cop
 | [Progress Submit](https://uibrik.com/components/progress-submit) | A submit button that fills as its form gets filled in and turns on when the fill reaches the end, then shows a spinner and a check while it submits. The label inverts exactly where the fill's edge passes through it. | `progress-submit` |
 | [Prompt Input](https://uibrik.com/components/prompt-input) | An AI prompt box that grows as you type, with file attachments, a model picker, slash commands, @mentions, a send button that turns into stop, and voice dictation whose words settle in as they are heard. | `prompt-input` |
 | [Pull Toward Cursor](https://uibrik.com/components/pull-to-cursor) | Letters lean toward the cursor like a magnet. | `pull-to-cursor` |
+| [Quiet Footer](https://uibrik.com/components/quiet-footer) | A calm, complete footer: brand, description and social marks beside three link columns, then the fine print with your email, phone and address. A soft pill glides from link to link under the pointer. | `quiet-footer` |
 | [Radio Group](https://uibrik.com/components/radio-group) | A radio group where one dot travels to the option you choose instead of blinking, as plain rows or bordered cards with an outline that follows, with full arrow-key control. | `radio-group` |
 | [Read Receipts](https://uibrik.com/components/read-receipts) | A message bubble whose clock turns into one tick, then two, then fills with colour once the message is read. | `read-receipts` |
 | [Redact and Reveal](https://uibrik.com/components/redact-reveal) | Black bars redact a line, then lift to reveal the next. | `redact-reveal` |
