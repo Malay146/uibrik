@@ -12,6 +12,9 @@ import {
 import { useEffect, useLayoutEffect, useRef, useState, type FocusEvent, type KeyboardEvent, type PointerEvent } from "react";
 import { cn } from "@/lib/utils";
 
+// Space the strip of buttons keeps around itself so clipping it never cuts a focus ring.
+const RING = 4;
+
 const SPRING = { type: "spring", duration: 0.42, bounce: 0 } as const;
 
 // One type scale for both states, so the text never moves or resizes when the
@@ -211,7 +214,9 @@ export function InlineEdit({
   };
 
   const shown = editing ? draft : value;
-  const buttonsWidth = s.button * 2 + 4 + 6;
+  // Gap to the field, both buttons and the gap between them, plus room for a
+  // focus ring inside the clipped strip.
+  const buttonsWidth = 6 + s.button * 2 + 4 + RING;
   // Keep focus in the input while the buttons are pressed: Safari never
   // focuses a clicked button, so blur would otherwise see nowhere to go.
   const keepFocus = (e: PointerEvent) => e.preventDefault();
@@ -320,11 +325,14 @@ export function InlineEdit({
         {editing && (
           <motion.div
             key="actions"
-            initial={{ width: 0 }}
+            initial={{ width: RING }}
             animate={{ width: buttonsWidth }}
-            exit={{ width: 0 }}
+            exit={{ width: RING }}
             transition={reduce ? { duration: 0 } : SPRING}
-            className="flex shrink-0 items-center justify-end gap-1"
+            // Buttons hang from the field's edge and are clipped on the far side,
+            // so they are uncovered and covered again without crossing the text.
+            style={{ paddingBlock: RING, marginBlock: -RING, paddingRight: RING, marginRight: -RING }}
+            className="flex shrink-0 items-center gap-1 overflow-hidden pl-1.5"
           >
             {(["save", "cancel"] as const).map((kind, i) => (
               <motion.button
@@ -335,9 +343,9 @@ export function InlineEdit({
                 onPointerDown={keepFocus}
                 onClick={() => (kind === "save" ? save(true) : cancel(true))}
                 onBlur={onBlur}
-                initial={{ opacity: 0, scale: 0.6, x: -10 }}
-                animate={{ opacity: 1, scale: 1, x: 0 }}
-                exit={{ opacity: 0, scale: 0.6, x: -10, transition: { duration: 0.15 } }}
+                initial={{ opacity: 0, scale: 0.6 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: 0.6, transition: { duration: reduce ? 0 : 0.15 } }}
                 whileTap={{ scale: 0.92 }}
                 transition={reduce ? { duration: 0 } : { ...SPRING, delay: i * 0.04 }}
                 style={{ width: s.button, height: s.button, borderRadius: Math.max(radius - 2, 0) }}
