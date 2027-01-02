@@ -1345,6 +1345,42 @@
       ]
     },
     {
+      "name": "finish-picker",
+      "type": "registry:component",
+      "title": "Finish Picker",
+      "description": "Choose a colour on the product itself. Point at a finish and a small patch of it appears on the 3D product. Pick it and it spreads over the whole surface with a wet edge, while the name respells itself and the price rolls. The handle takes its own finishes, with real wood grain, and turns to face you when you switch to it. Drag to spin, press the lid to look inside. Comes with a kettle; pass a .glb to use your own product.",
+      "categories": [
+        "inputs"
+      ],
+      "dependencies": [
+        "@number-flow/react@^0.6.2",
+        "motion@^15.0.3",
+        "three@^0.186.1"
+      ],
+      "devDependencies": [
+        "@types/three@^0.186.0"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "meta": {
+        "import": "@/registry/finish-picker/finish-picker",
+        "export": "FinishPicker"
+      },
+      "files": [
+        {
+          "path": "components/finish-picker/finish-picker.tsx",
+          "type": "registry:component",
+          "target": "@components/uibrik/finish-picker/finish-picker.tsx"
+        },
+        {
+          "path": "components/finish-picker/product-stage.ts",
+          "type": "registry:lib",
+          "target": "@components/uibrik/finish-picker/product-stage.ts"
+        }
+      ]
+    },
+    {
       "name": "fold-tabs",
       "type": "registry:component",
       "title": "Fold Tabs",

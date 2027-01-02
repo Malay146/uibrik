@@ -3,12 +3,12 @@
 <h1 align="center">uibrik</h1>
 
 <p align="center">
-  <b>159 free, animated React components.</b><br>
+  <b>160 free, animated React components.</b><br>
   Built with Tailwind CSS v4 and Motion. Install with the shadcn CLI, or let your AI agent do it over MCP.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/components-159%20free-111111?style=flat-square" alt="components: 159 free">
+  <img src="https://img.shields.io/badge/components-160%20free-111111?style=flat-square" alt="components: 160 free">
   <img src="https://img.shields.io/badge/license-MIT-111111?style=flat-square" alt="license: MIT">
   <img src="https://img.shields.io/badge/React-19-111111?style=flat-square" alt="React: 19">
   <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-111111?style=flat-square" alt="Tailwind CSS: v4">
@@ -202,21 +202,22 @@ Click any component to open its live demo, where you can tweak its props and cop
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/elastic-slider"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/elastic-slider/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/elastic-slider/thumb-light-sm.webp" alt="Elastic Slider" width="260"></picture><br><b>Elastic Slider</b></a></td>
   </tr>
   <tr>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/finish-picker"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/finish-picker/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/finish-picker/thumb-light-sm.webp" alt="Finish Picker" width="260"></picture><br><b>Finish Picker</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/inline-edit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/inline-edit/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/inline-edit/thumb-light-sm.webp" alt="Inline Edit" width="260"></picture><br><b>Inline Edit</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/radio-group"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/radio-group/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/radio-group/thumb-light-sm.webp" alt="Radio Group" width="260"></picture><br><b>Radio Group</b></a></td>
-    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/reject-drop-input"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/reject-drop-input/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/reject-drop-input/thumb-light-sm.webp" alt="Reject Drop Input" width="260"></picture><br><b>Reject Drop Input</b></a></td>
   </tr>
   <tr>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/reject-drop-input"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/reject-drop-input/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/reject-drop-input/thumb-light-sm.webp" alt="Reject Drop Input" width="260"></picture><br><b>Reject Drop Input</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/segmented-control"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/segmented-control/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/segmented-control/thumb-light-sm.webp" alt="Segmented Control" width="260"></picture><br><b>Segmented Control</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/smart-paste"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/smart-paste/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/smart-paste/thumb-light-sm.webp" alt="Smart Paste" width="260"></picture><br><b>Smart Paste</b></a></td>
-    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/spill-textarea"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/spill-textarea/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/spill-textarea/thumb-light-sm.webp" alt="Spill Textarea" width="260"></picture><br><b>Spill Textarea</b></a></td>
   </tr>
   <tr>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/spill-textarea"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/spill-textarea/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/spill-textarea/thumb-light-sm.webp" alt="Spill Textarea" width="260"></picture><br><b>Spill Textarea</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/swap-fields"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/swap-fields/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/swap-fields/thumb-light-sm.webp" alt="Swap Fields" width="260"></picture><br><b>Swap Fields</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/tactile-toggles"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/tactile-toggles/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/tactile-toggles/thumb-light-sm.webp" alt="Tactile Toggles" width="260"></picture><br><b>Tactile Toggles</b></a></td>
-    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/tag-input"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/tag-input/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/tag-input/thumb-light-sm.webp" alt="Tag Input" width="260"></picture><br><b>Tag Input</b></a></td>
   </tr>
   <tr>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/tag-input"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/tag-input/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/tag-input/thumb-light-sm.webp" alt="Tag Input" width="260"></picture><br><b>Tag Input</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/waitlist-input"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/waitlist-input/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/waitlist-input/thumb-light-sm.webp" alt="Waitlist Input" width="260"></picture><br><b>Waitlist Input</b></a></td>
   </tr>
 </table>
@@ -543,6 +544,7 @@ Click any component to open its live demo, where you can tweak its props and cop
 | [Falling Letters](https://uibrik.com/components/falling-letters) | Letters drop in and settle with a small bounce. | `falling-letters` |
 | [File Card](https://uibrik.com/components/file-card) | A document card whose corner curls on hover to show the next page, with older versions stacked behind the sheet. | `file-card` |
 | [Filter Grid](https://uibrik.com/components/filter-grid) | Tabs over a grid of tiles that can sit in several tabs: tiles in both glide to their new places, leaving ones blur away, newcomers grow in one by one, and the grid's height eases to fit. | `filter-grid` |
+| [Finish Picker](https://uibrik.com/components/finish-picker) | Choose a colour on the product itself. Point at a finish and a small patch of it appears on the 3D product. Pick it and it spreads over the whole surface with a wet edge, while the name respells itself and the price rolls. The handle takes its own finishes, with real wood grain, and turns to face you when you switch to it. Drag to spin, press the lid to look inside. Comes with a kettle; pass a .glb to use your own product. | `finish-picker` |
 | [Fold Tabs](https://uibrik.com/components/fold-tabs) | Tabs that fold into an accordion when their container gets narrow, with the track, the active pill and every label carried across so the switch reads as one object changing shape. | `fold-tabs` |
 | [Fold Toolbar](https://uibrik.com/components/fold-toolbar) | An icon button that unfolds into a tray of tools, pushing its neighbours aside, and folds back into whichever tool you pick. | `fold-toolbar` |
 | [Folder FAQ](https://uibrik.com/components/folder-faq) | An FAQ laid out as files in a drawer: each question peeks out on its tab, and opening one lifts it from the stack while the folders in front slide down to uncover the answer. | `folder-faq` |
